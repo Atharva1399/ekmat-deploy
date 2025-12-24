@@ -8,7 +8,7 @@ import { theme } from '../styles/theme';
 import { Wallet, User, LogOut, Copy } from 'lucide-react';
 
 const ProfilePage: React.FC = () => {
-    const { account, provider } = useProvider();
+    const { account } = useProvider();
     const { showToast } = useToast();
 
     const shortAddr = (addr: string) => addr?.substring(0, 6) + '...' + addr?.substring(addr.length - 4);
